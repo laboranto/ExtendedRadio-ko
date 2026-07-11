@@ -1,0 +1,6 @@
+{
+    "name": "시티즈방송",
+    "description": "우리 도시 곳곳을 잇는 종합편성 방송국",
+    "icon": "coui://extendedradio/CustomRadios/시티즈방송/icon.svg",
+    "allowAds": true
+}

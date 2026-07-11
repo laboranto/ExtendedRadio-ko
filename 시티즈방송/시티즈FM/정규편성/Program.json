@@ -1,0 +1,8 @@
+{
+    "name": "정규 편성",
+    "description": "음악과 사연, 뉴스가 어우러진 24시간 종합편성",
+    "startTime": "00:00",
+    "endTime": "00:00",
+    "loopProgram": true,
+    "pairIntroOutro": false
+}

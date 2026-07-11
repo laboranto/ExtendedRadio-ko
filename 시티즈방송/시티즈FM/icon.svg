@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="32" fill="#E24A3B"/>
+  <circle cx="32" cy="32" r="27" fill="none" stroke="#F5F5F0" stroke-width="1.5" opacity="0.25"/>
+
+  <!-- broadcast tower -->
+  <path d="M32 12 L37 40 L27 40 Z" fill="#F5F5F0"/>
+  <rect x="30.5" y="8" width="3" height="5" rx="1.5" fill="#F5F5F0"/>
+  <circle cx="32" cy="7" r="2.2" fill="#1B3A6B"/>
+
+  <!-- radio waves -->
+  <path d="M21 26 A16 16 0 0 0 21 34" fill="none" stroke="#F5F5F0" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M43 26 A16 16 0 0 1 43 34" fill="none" stroke="#F5F5F0" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- FM wordmark -->
+  <text x="32" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="15" fill="#F5F5F0" letter-spacing="1">FM</text>
+</svg>
